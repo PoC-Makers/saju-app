@@ -3,6 +3,7 @@
 - 기준일: 2026-12-18 (이미지 자르기 규칙 추가)
 - 원본: [Figma '호랑사주 앱 시안'](https://www.figma.com/design/GhbgXeTme0mkpHhxVXINEg) → **디자인 시스템** 페이지
 - **상세 스펙(글꼴·크기·색상 코드·화면별 요소):** [`spec.md`](spec.md)
+- **상업적 이용 검토(글꼴·이미지·상표):** [`license-review.md`](license-review.md)
 - 개발용 파일: [`tokens.json`](tokens.json)(값 원본), [`tokens.css`](tokens.css)(CSS 변수와 텍스트 클래스)
 - Figma 이름과 코드 이름은 1:1로 대응한다(예: Figma 텍스트 스타일 `Title/H2` = `.title-h2` = `typography.title-h2`).
 
